@@ -55,5 +55,12 @@
     "fontDescription": "Teckensnitt att använda i artiklarna.",
     "point": "Poäng",
     "points": "Poäng",
-    "qualifyings": "Kvalificeringar"
+    "qualifyings": "Kvalificeringar",
+    "checkUpdates": "Sök efter en ny uppdatering",
+    "dataNotAvailable": "Datan är för närvarande otillgänglig.",
+    "dataSaverModeSub": "Bilder och videor med låg kvalitet.",
+    "defaultValue": "Standard",
+    "deleteUrl": "Vill du radera den här URL:en?",
+    "errorOccurredDetails": "Appen stötte på ett okänt fel.\nVänligen försök igen senare.",
+    "followSystem": "Följ systemet"
 }
